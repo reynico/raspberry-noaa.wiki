@@ -61,3 +61,9 @@ CONSUMER_SECRET = ''
 ACCESS_TOKEN_KEY = ''
 ACCESS_TOKEN_SECRET = ''
 ```
+
+## Set Nginx vhost
+Copy the [nginx.cfg](https://github.com/reynico/raspberry-noaa/blob/master/nginx.cfg) file to `/etc/nginx/conf.d/` folder. Configure your paths then reload nginx
+```
+sudo systemctl reload nginx
+```
