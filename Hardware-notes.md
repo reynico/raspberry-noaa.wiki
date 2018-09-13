@@ -14,3 +14,6 @@ I'm using a cheap (and probably fake) 16GB Kingston SD card, no reported issues.
 
 # SDR Dongle and reception
 I'm using a rtl-sdr.com usb dongle, works great. I'm also using a FM trap (88-108Mhz) to avoid FM broadcast signals.
+
+# Antenna
+I'm using a homemade QFH antenna. Refer to [Jcoppens QFH antenna website](http://jcoppens.com/ant/qfh/index.en.php) for building and calculations
