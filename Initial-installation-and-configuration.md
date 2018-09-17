@@ -32,8 +32,9 @@ sudo cp ./rtl-sdr/rtl-sdr.rules /etc/udev/rules.d/
 There's a deb package for it
 ```
 cd /tmp/
-wget http://www.wxtoimg.com/beta/wxtoimg-armhf-2.11.2-beta.deb
-sudo dpkg -i wxtoimg-armhf-2.11.2-beta.deb
+wget https://wxtoimgrestored.xyz/beta/wxtoimg-linux-armhf-2.11.2-beta.tar.gz
+sudo cp -r etc/* /etc/
+sudo cp -r usr/* /usr/
 ```
 # Raspberry-noaa configuration
 ## Clone this repo
