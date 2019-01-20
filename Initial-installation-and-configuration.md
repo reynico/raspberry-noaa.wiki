@@ -6,7 +6,7 @@ I'm using [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) as it have
 - `sudo apt-get install predict python-setuptools ntp cmake libusb-1.0 git sox at nginx`
 
 ## Install rtl_sdr
-- `sudo vim /etc/modprobe.d/rtlsdr.conf`
+- `sudo vi /etc/modprobe.d/rtlsdr.conf`
 Put:
 ```
 blacklist dvb_usb_rtl28xxu
@@ -16,11 +16,11 @@ blacklist rtl2830
 - clone rlt-sdr git repo:
 ```
 cd /tmp/
-git clone https://github.com/keenerd/rtl-sdr.git
+git clone https://github.com/osmocom/rtl-sdr.git
 cd rtl-sdr/
 mkdir build
 cd build
-cmake ../ -DINSTALL_UDEV_RULES=ON
+cmake ../ -DINSTALL_UDEV_RULES=ON -DDETACH_KERNEL_DRIVER=ON
 make
 sudo make install
 sudo ldconfig
@@ -32,15 +32,14 @@ sudo cp ./rtl-sdr/rtl-sdr.rules /etc/udev/rules.d/
 There's a deb package for it
 ```
 cd /tmp/
-wget https://wxtoimgrestored.xyz/beta/wxtoimg-linux-armhf-2.11.2-beta.tar.gz
-sudo cp -r etc/* /etc/
-sudo cp -r usr/* /usr/
+wget http://www.wxtoimg.com/beta/wxtoimg-armhf-2.11.2-beta.deb
+sudo dpkg -i wxtoimg-armhf-2.11.2-beta.deb
 ```
 # Raspberry-noaa configuration
 ## Clone this repo
 ```
 cd ~
-git@github.com:reynico/raspberry-noaa.git
+git clone https://github.com/reynico/raspberry-noaa.git
 ```
 Move `.noaa.conf` to your home folder
 ```
