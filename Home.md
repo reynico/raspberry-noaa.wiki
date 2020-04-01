@@ -1,2 +1,2 @@
 Welcome to the raspberry-noaa wiki!
-See the [initial install and configuration guide](https://github.com/reynico/raspberry-noaa/wiki/Initial-installation-and-configuration) and the [hardware notes](https://github.com/reynico/raspberry-noaa/wiki/Hardware-notes). There are a few pictures of [my deployed station](https://github.com/reynico/raspberry-noaa/wiki/Setup-pictures---implementation) as well.
+See the [initial install and configuration guide](https://github.com/reynico/raspberry-noaa/blob/master/INSTALL.md) and the [hardware notes](https://github.com/reynico/raspberry-noaa/blob/master/HARDWARE.md). There are a few pictures of [my deployed station](https://github.com/reynico/raspberry-noaa/wiki/Setup-pictures---implementation) as well.
